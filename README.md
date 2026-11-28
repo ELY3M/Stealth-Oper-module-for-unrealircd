@@ -1,7 +1,7 @@
 # Stealth Oper module for unrealircd 6.x
 
 I am sure some of you remember that older Unrealircd versions used to have this +I mode 
-for net admins and opers to hide themselves in channels and irc networks.     
+for net admins and opers to hide themselves in channels and irc network.     
 
 It uses X mode as default because the newer Unrealircd 6.x have I mode for different thing.    
 
